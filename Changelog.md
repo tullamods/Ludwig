@@ -1,3 +1,6 @@
+### 12.1.3-b
+* Automated item data update for Standard. Beep boop!
+
 ### 12.1.3-a
 * Automated item data update for TBC. Beep boop!
 
