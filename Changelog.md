@@ -1,3 +1,7 @@
+### 12.1.4
+* Now has a Forever-specific database, instead of reusing classic data.
+* Updated data for Standard.
+
 ### 12.1.3-b
 * Automated item data update for Standard. Beep boop!
 
