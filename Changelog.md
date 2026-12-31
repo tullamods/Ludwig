@@ -1,3 +1,6 @@
+### 12.1.4-a
+* Automated item data update for Camelot and Standard. Beep boop!
+
 ### 12.1.4
 * Now has a Forever-specific database, instead of reusing classic data.
 * Updated data for Standard.
